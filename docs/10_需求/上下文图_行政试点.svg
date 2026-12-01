@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" font-family="'PingFang SC','Microsoft YaHei','Noto Sans CJK SC','Source Han Sans SC',sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748B"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1240" height="800" fill="#FFFFFF"/>
+
+  <text x="620" y="44" text-anchor="middle" font-size="21" font-weight="bold" fill="#1F2D3D">工作上下文图 · OA 行政试点</text>
+  <text x="620" y="72" text-anchor="middle" font-size="12.5" fill="#5A6B7E">中间一框＝工作范围（问题空间）；四周＝相邻系统；箭头＝进出业务的信息流，不表达控制关系</text>
+
+  <!-- 中央：工作范围 -->
+  <rect x="480" y="250" width="280" height="470" rx="16" fill="#E8F1FB" stroke="#2F6FB2" stroke-width="2"/>
+  <text x="620" y="294" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3C5F">行政事务中心业务</text>
+  <text x="620" y="318" text-anchor="middle" font-size="11.5" fill="#55677D">（工作范围 · 本项目研究的问题空间）</text>
+  <text x="620" y="362" text-anchor="middle" font-size="13.5" fill="#24354A">活动与会议主链</text>
+  <text x="620" y="404" text-anchor="middle" font-size="13.5" fill="#24354A">值班与考勤</text>
+  <text x="620" y="446" text-anchor="middle" font-size="13.5" fill="#24354A">志愿服务时长</text>
+  <text x="620" y="488" text-anchor="middle" font-size="13.5" fill="#24354A">公假条办理</text>
+  <text x="620" y="530" text-anchor="middle" font-size="13.5" fill="#24354A">反向单受理</text>
+  <text x="620" y="572" text-anchor="middle" font-size="13.5" fill="#24354A">组织底座 · 身份与任期</text>
+  <text x="620" y="630" text-anchor="middle" font-size="11" fill="#6B7C90">（包括其中的全部人工与线下动作）</text>
+
+  <!-- 左侧：组织中的人 -->
+  <rect x="60" y="273" width="180" height="54" rx="10" fill="#F5F7FA" stroke="#7B8CA1" stroke-width="1.4"/>
+  <text x="150" y="294" text-anchor="middle" font-size="13" font-weight="bold" fill="#2C3E50">就创处老师</text>
+  <text x="150" y="313" text-anchor="middle" font-size="11" fill="#5A6B7E">（副处长＋指导老师）</text>
+
+  <rect x="60" y="358" width="180" height="54" rx="10" fill="#F5F7FA" stroke="#7B8CA1" stroke-width="1.4"/>
+  <text x="150" y="380" text-anchor="middle" font-size="12" fill="#2C3E50">轮值团长 · 副团长/精英团</text>
+  <text x="150" y="399" text-anchor="middle" font-size="12" fill="#2C3E50">各中心主管</text>
+
+  <rect x="60" y="443" width="180" height="54" rx="10" fill="#F5F7FA" stroke="#7B8CA1" stroke-width="1.4"/>
+  <text x="150" y="475" text-anchor="middle" font-size="13" fill="#2C3E50">干事 · 实习生</text>
+
+  <rect x="60" y="528" width="180" height="54" rx="10" fill="#F5F7FA" stroke="#7B8CA1" stroke-width="1.4"/>
+  <text x="150" y="550" text-anchor="middle" font-size="12" fill="#2C3E50">承办学院 · 用人单位</text>
+  <text x="150" y="569" text-anchor="middle" font-size="12" fill="#2C3E50">广告公司 · 物业 · 运输</text>
+
+  <!-- 左侧箭头 -->
+  <text x="360" y="262" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">任务下达 · 改单</tspan><tspan x="360" dy="14">终审 · 签发 · 用印</tspan></text>
+  <line x1="240" y1="286" x2="478" y2="286" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="482" y1="314" x2="242" y2="314" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="360" y="334" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">待审队列 · 材料齐备</tspan><tspan x="360" dy="14">假条 PDF 回传</tspan></text>
+
+  <text x="360" y="347" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">任务 · 材料</tspan><tspan x="360" dy="14">反向单 · 报数</tspan></text>
+  <line x1="240" y1="371" x2="478" y2="371" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="482" y1="399" x2="242" y2="399" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="360" y="419" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">派工 · 催办</tspan><tspan x="360" dy="14">看板与通知</tspan></text>
+
+  <text x="360" y="432" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">认领 · 报进度</tspan><tspan x="360" dy="14">扫码签到 · 申报时长</tspan></text>
+  <line x1="240" y1="456" x2="478" y2="456" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="482" y1="484" x2="242" y2="484" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="360" y="504" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">我的任务 · 提醒</tspan><tspan x="360" dy="14">时长记录</tspan></text>
+
+  <text x="360" y="517" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">场地物料需求</tspan><tspan x="360" dy="14">邀约信息</tspan></text>
+  <line x1="240" y1="541" x2="478" y2="541" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="482" y1="569" x2="242" y2="569" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="360" y="589" text-anchor="middle" font-size="11" fill="#46586C"><tspan x="360" dy="0">需求与通知</tspan></text>
+
+  <!-- 右侧：外部系统 -->
+  <rect x="980" y="273" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="305" text-anchor="middle" font-size="13" fill="#5C4322">86 云仓库</text>
+
+  <rect x="980" y="353" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="385" text-anchor="middle" font-size="13" fill="#5C4322">财务 · 校园门户</text>
+
+  <rect x="980" y="433" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="465" text-anchor="middle" font-size="13" fill="#5C4322">第二课堂系统</text>
+
+  <rect x="980" y="513" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="545" text-anchor="middle" font-size="13" fill="#5C4322">教务系统</text>
+
+  <rect x="980" y="593" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="625" text-anchor="middle" font-size="13" fill="#5C4322">QQ · 微信群</text>
+
+  <rect x="980" y="673" width="180" height="54" rx="10" fill="#FDF6EC" stroke="#C69258" stroke-width="1.4"/>
+  <text x="1070" y="705" text-anchor="middle" font-size="13" fill="#5C4322">在线收集表</text>
+
+  <!-- 右侧箭头 -->
+  <text x="870" y="280" text-anchor="middle" font-size="11" fill="#46586C">领用申请</text>
+  <line x1="762" y1="286" x2="978" y2="286" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="978" y1="314" x2="762" y2="314" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="870" y="332" text-anchor="middle" font-size="11" fill="#46586C">出库结果 · 外部单号</text>
+
+  <text x="870" y="360" text-anchor="middle" font-size="11" fill="#46586C">报销单据</text>
+  <line x1="762" y1="366" x2="978" y2="366" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <line x1="978" y1="394" x2="762" y2="394" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="870" y="412" text-anchor="middle" font-size="11" fill="#46586C">报销进度</text>
+
+  <text x="870" y="454" text-anchor="middle" font-size="11" fill="#46586C">时长与积分数据（人工导出）</text>
+  <line x1="762" y1="460" x2="978" y2="460" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <text x="870" y="534" text-anchor="middle" font-size="11" fill="#46586C">课表 PDF（凭证）</text>
+  <line x1="978" y1="540" x2="762" y2="540" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <text x="870" y="614" text-anchor="middle" font-size="11" fill="#46586C">提醒转达（并存）</text>
+  <line x1="762" y1="620" x2="978" y2="620" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+
+  <text x="870" y="694" text-anchor="middle" font-size="11" fill="#46586C">现状时长申报</text>
+  <line x1="978" y1="700" x2="762" y2="700" stroke="#64748B" stroke-width="1.4" marker-end="url(#arr)"/>
+  <text x="870" y="718" text-anchor="middle" font-size="10.5" fill="#8A6D3B">（被替代对象之一）</text>
+</svg>
